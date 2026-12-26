@@ -4,17 +4,138 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TALENT SHOW</title>
+
 <style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Arial;background:#160f0a;color:white}
-header{background:#2b1b10;padding:20px;text-align:center;border-bottom:2px solid gold}
-.logo{font-size:45px;font-weight:bold;color:gold}
-.logo span{color:#b87535}
-header h2{margin:5px;color:white}
-nav{display:flex;justify-content:space-around;background:#392417;padding:14px;position:sticky;top:0}
-nav a{color:gold;text-decoration:none;font-size:13px}
-main{padding:18px}
-.welcome{background:linear-gradient(135deg,#6b421e,#24150c);padding:25px;border-radius:15px}
-h1{color:gold}
-button{background:gold;color:#24150c;border:0;padding:12px 18px;border-radius:8px;font-weight:bold}
-.card{background:#2b1b10;padding:18px;margin-top:15px;border-radius:12px}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+ font-family:Arial,sans-serif;
+ background:#160f0a;
+ color:white;
+}
+header{
+ background:#2b1b10;
+ padding:20px;
+ text-align:center;
+ border-bottom:2px solid gold;
+}
+.logo{
+ font-size:55px;
+ font-weight:bold;
+ color:gold;
+}
+.logo span{color:#a66b3f}
+header p{margin-top:8px;color:#e5c58a}
+nav{
+ display:flex;
+ overflow-x:auto;
+ gap:25px;
+ padding:16px;
+ background:#392417;
+ position:sticky;
+ top:0;
+}
+nav a{color:gold;text-decoration:none;white-space:nowrap}
+main{padding:16px;max-width:850px;margin:auto}
+section{
+ background:#2b1b10;
+ padding:20px;
+ margin-bottom:18px;
+ border-radius:14px;
+}
+h2{color:gold;margin-bottom:14px}
+button{
+ background:gold;
+ color:#24150c;
+ border:0;
+ padding:12px 18px;
+ border-radius:8px;
+ font-weight:bold;
+ cursor:pointer;
+}
+input,textarea{
+ width:100%;
+ padding:13px;
+ margin:8px 0;
+ border-radius:7px;
+ border:0;
+}
+.card{
+ background:#432c1c;
+ padding:15px;
+ border-radius:10px;
+ margin:10px 0;
+}
+footer{text-align:center;padding:25px;color:#c9a66b}
+</style>
+</head>
+
+<body>
+
+<header>
+ <div class="logo">T<span>S</span></div>
+ <h1>TALENT SHOW</h1>
+ <p>Discover Talents. Connect People. Show the World.</p>
+</header>
+
+<nav>
+ <a href="#home">Home</a>
+ <a href="#friends">Friends</a>
+ <a href="#messages">Messages</a>
+ <a href="#notifications">Notifications</a>
+ <a href="#videos">Videos</a>
+ <a href="#news">News</a>
+ <a href="#ai">AI Studio</a>
+ <a href="#profile">Profile</a>
+</nav>
+
+<main>
+
+<section id="home">
+ <h2>Welcome to TALENT SHOW</h2>
+ <p>Discover amazing people and showcase your talents to the world.</p>
+ <br>
+ <button onclick="showMessage('Welcome to TALENT SHOW!')">Get Started</button>
+</section>
+
+<section id="friends">
+ <h2>Friends & Talents</h2>
+ <div class="card">🎤 Singing</div>
+ <div class="card">💃 Dancing</div>
+ <div class="card">⚽ Football</div>
+ <div class="card">🎭 Acting</div>
+ <div class="card">😂 Comedy</div>
+ <div class="card">🎨 Art & Design</div>
+</section>
+
+<section id="messages">
+ <h2>Messages</h2>
+ <p>Connect and communicate with friends.</p>
+</section>
+
+<section id="notifications">
+ <h2>Notifications 🔔</h2>
+ <p>Your latest notifications will appear here.</p>
+</section>
+
+<section id="videos">
+ <h2>Videos 🎬</h2>
+ <p>Watch and share amazing talent videos.</p>
+</section>
+
+<section id="news">
+ <h2>Talent Show News 📰</h2>
+ <p>Entertainment, sports, celebrity and talent news.</p>
+</section>
+
+<section id="ai">
+ <h2>AI Studio ✨</h2>
+ <textarea placeholder="What would you like AI to help you create?"></textarea>
+ <button onclick="showMessage('AI Studio will be connected to an AI service in the next stage.')">Create with AI</button>
+</section>
+
+<section id="profile">
+ <h2>Create Your Account</h2>
+ <input type="text" placeholder="Full Name">
+ <input type="email" placeholder="Email Address">
+ <input type="password" placeholder="Password">
+ <button onclick="show
